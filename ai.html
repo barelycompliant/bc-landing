@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="How Barely Compliant uses artificial intelligence, reviews software, handles privacy, and takes responsibility for its projects.">
+    <meta name="description" content="How we use AI and review our software.">
     <meta name="theme-color" content="#001f11">
     <meta property="og:title" content="AI Policy | Barely ⊅ Compliant">
-    <meta property="og:description" content="How we use AI and review our software. Yes, we use it. No, the vibes do not constitute a test suite.">
+    <meta property="og:description" content="How we use AI and review our software.">
     <meta property="og:type" content="website">
     <link rel="canonical" href="https://barelycompliant.dev/ai.html">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -17,7 +17,6 @@
 </head>
 <body>
     <a class="skip" href="#main">Skip to content</a>
-
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="index.html">Barely <span>⊅</span> Compliant</a>
@@ -34,29 +33,16 @@
     </header>
 
     <main id="main" class="shell">
-
         <section class="page-intro">
             <p class="eyebrow">/ AI POLICY</p>
             <h1>About the AI thing.</h1>
             <p>Apparently, this needs its own page.</p>
-            <p>
-                <small>
-                    Last updated:
-                    <time datetime="2026-12-08">December 8, 2026</time>
-                    · Applies to all Barely ⊅ Compliant projects.
-                </small>
-            </p>
+            <p><small>Last updated: December 8, 2026 · Applies to all Barely ⊅ Compliant projects.</small></p>
         </section>
 
         <aside class="policy-callout prose">
-            <strong>Every line of project code we write, generate, or modify is human-reviewed before release.</strong>
-            <p>
-                We inspect code, examine execution flow, consider security
-                and privacy implications, test functionality, and use our
-                own products in everyday life where applicable.
-                Regardless of how our software is written, we take
-                responsibility for what we publish.
-            </p>
+            <strong>Every line of code we write, generate, or modify is human-reviewed before release.</strong>
+            <p>We test functionality, inspect code and execution flow, consider security and privacy implications, and use our own products in everyday life where applicable.</p>
         </aside>
 
         <section class="section prose faq" aria-label="Questions and answers">
@@ -68,130 +54,38 @@
 
             <article class="faq-item">
                 <h2>To write code?</h2>
-                <p>
-                    Yes. Also to debug it, write documentation, work on
-                    branding and design, and occasionally figure out why
-                    something that worked yesterday has decided not to
-                    work today.
-                </p>
+                <p>Yes. Also to debug it, write documentation, work on branding and design, and occasionally figure out why something that worked yesterday has decided not to work today.</p>
             </article>
 
             <article class="faq-item">
                 <h2>Which AI?</h2>
-                <p>
-                    Primarily ChatGPT and Claude. The amount of assistance
-                    varies by project, from a single function to substantial
-                    portions of the codebase. That being said, we won't
-                    pretend it's usually just a little autocomplete.
-                    It's generally on the higher end.
-                </p>
+                <p>ChatGPT and Claude. The amount of assistance varies by project, from a single function to substantial portions of the code. That being said, we won’t lie—it’s generally on the higher end.</p>
             </article>
 
             <article class="faq-item">
-                <h2>So you're vibe coding?</h2>
-                <p>
-                    Sure, if that's what we're calling it this week.
-                    The vibes do not constitute a test suite.
-                </p>
+                <h2>So you’re vibe coding?</h2>
+                <p>Sure, if that’s what we’re calling it this week. The vibes do not constitute a test suite.</p>
             </article>
 
             <article class="faq-item">
-                <h2>Aren't you supposed to be developers?</h2>
-                <p>
-                    We are. We also have a life. Knowing how to write
-                    software and wanting to spend every available hour
-                    writing it are different things.
-                </p>
-                <p>
-                    We determine what our products should do, make
-                    implementation decisions, review the resulting code,
-                    test it, and maintain it. We are not particularly
-                    concerned with maximizing the number of characters
-                    we personally type.
-                </p>
+                <h2>Aren’t you supposed to be web developers?</h2>
+                <p>We are. We also have a life. Knowing how to write software and wanting to spend every available hour writing it are different things. We make the decisions, review the implementation, and take responsibility for the result.</p>
             </article>
 
             <article class="faq-item">
                 <h2>So you just publish whatever comes out?</h2>
-                <p>
-                    No. Project code is reviewed before release, regardless
-                    of whether it was written by a human, generated by AI,
-                    or produced through some combination of the two.
-                </p>
-                <p>
-                    We inspect the implementation for bugs, examine code
-                    and execution flow, consider security and privacy
-                    implications, and test the functionality of the
-                    resulting product.
-                </p>
-                <p>
-                    Where practical, we also use our products ourselves
-                    in everyday life before releasing them.
-                    Inconveniencing ourselves is considerably preferable
-                    to inconveniencing everyone else.
-                </p>
+                <p>No. We review every line of code we write, generate, or modify for bugs, potential security vulnerabilities, and unintended behavior. We examine the flow of the code and execution traces, consider privacy implications, and test the functionality. Where practical, we use the product ourselves day to day before release.</p>
+                <p>This applies to all our projects and releases, regardless of how much or how little AI was involved.</p>
             </article>
 
             <article class="faq-item">
-                <h2>Do you actually understand the code you're publishing?</h2>
-                <p>
-                    Understanding the implementation and its behavior is
-                    part of our review process. If we cannot establish
-                    what a piece of code does, why it is there, or what
-                    implications it has, it requires further investigation.
-                </p>
-                <p>
-                    "Claude said it works" is not a release criterion.
-                </p>
+                <h2>Do you actually understand the code you’re publishing?</h2>
+                <p>We aim to understand what the code does, why it is there, and how it interacts with the rest of the product. If we cannot establish what something does or why it is necessary, it requires further review. “Claude said it works” is not a release criterion.</p>
             </article>
 
             <article class="faq-item">
                 <h2>Does human-reviewed mean independently audited?</h2>
-                <p>
-                    No. Our review process is an internal development
-                    practice, not an independent security audit,
-                    certification, or guarantee that the software is
-                    free of vulnerabilities.
-                </p>
-                <p>
-                    Our line-by-line review commitment applies to project
-                    code we write, generate, or modify. It does not mean
-                    we have independently audited every line of every
-                    third-party library, browser, or underlying platform
-                    on which our software depends.
-                </p>
-                <p>
-                    We are a small software studio. We are not a
-                    certification authority.
-                </p>
-            </article>
-
-            <article class="faq-item">
-                <h2>What about security?</h2>
-                <p>
-                    All of our current projects, and those we currently
-                    plan to develop, are either browser extensions with
-                    scoped permissions or static web applications
-                    that execute locally on the user's device.
-                </p>
-                <p>
-                    We aim to limit browser extension permissions to
-                    those necessary for the advertised functionality,
-                    avoid unnecessary access to user information, and
-                    minimize unnecessary external dependencies and
-                    network communication.
-                </p>
-                <p>
-                    Security considerations form part of our code review
-                    process. That does not mean these architectures are
-                    inherently immune to vulnerabilities, nor does it
-                    mean that local execution automatically makes
-                    something secure.
-                </p>
-                <p>
-                    Simplicity reduces certain risks. It does not
-                    repeal the existence of bugs.
-                </p>
+                <p>No. Human code review, security review, and functional testing are not equivalent to an independent security audit. Our review process also does not constitute a line-by-line audit of every third-party dependency. We are a small software studio, not a certification authority.</p>
             </article>
 
             <article class="faq-item">
@@ -201,59 +95,14 @@
 
             <article class="faq-item">
                 <h2>What if I find a bug or security vulnerability?</h2>
-                <p>
-                    Email
-                    <a href="mailto:support@barelycompliant.dev">support@barelycompliant.dev</a>
-                    with the affected project, version where applicable,
-                    a description of the issue, and instructions for
-                    reproducing it.
-                </p>
-                <p>
-                    This applies to functional bugs, security
-                    vulnerabilities, privacy concerns, excessive
-                    permissions, problematic dependencies, and issues
-                    you identify while reviewing our source code.
-                </p>
-                <p>
-                    You do not need to encounter an issue during normal
-                    use to report it. If you are reading through our
-                    repositories and notice something questionable,
-                    we would like to hear about it.
-                </p>
-                <p>
-                    For security vulnerabilities, please contact us
-                    privately before publicly disclosing details that
-                    could put users at risk. Do not include passwords,
-                    authentication tokens, or unnecessary personal
-                    information in your report.
-                </p>
-                <p>
-                    We would rather know about a problem than continue
-                    operating under the delightful assumption that
-                    everything is fine.
-                </p>
+                <p>Email <a href="mailto:support@barelycompliant.dev">support@barelycompliant.dev</a> with the product, what happened, and how to reproduce it. This includes functional bugs, security vulnerabilities, privacy concerns, and anything questionable you find while reviewing our source code.</p>
+                <p>You do not need to be a user of our software to report an issue. If you find a security vulnerability, please report it privately by email rather than posting the details publicly before we have had an opportunity to investigate and address it.</p>
+                <p>We would like to fix it.</p>
             </article>
 
             <article class="faq-item">
                 <h2>Who is responsible if the AI gets something wrong?</h2>
-                <p>
-                    We are.
-                </p>
-                <p>
-                    ChatGPT and Claude do not maintain our repositories,
-                    approve our releases, distribute our products, or
-                    handle our support correspondence. We do.
-                </p>
-                <p>
-                    Using AI does not transfer responsibility for the
-                    resulting software to the company that developed
-                    the AI. We are responsible for the development
-                    decisions we make and the code we choose to publish.
-                </p>
-                <p>
-                    Blaming the tool would be rather convenient.
-                    That's not how this works.
-                </p>
+                <p>We are. ChatGPT and Claude do not maintain our repositories, publish our releases, or answer our support emails. We do. Blaming the tool would be rather convenient, but that’s not how this works.</p>
             </article>
 
             <article class="faq-item">
@@ -263,310 +112,82 @@
 
             <article class="faq-item">
                 <h2>I think using AI is cheating.</h2>
-                <p>
-                    What exam are we taking?
-                </p>
-                <p>
-                    Our objective is to make something useful, not to
-                    maximize the number of keystrokes involved.
-                    Software development is not, in this context,
-                    an assessment of our ability to produce code
-                    without assistance.
-                </p>
-                <p>
-                    We believe software should be evaluated by what
-                    it does, how it behaves, how responsibly it is
-                    developed, and how it is maintained. The method
-                    used to produce its source code is relevant,
-                    but it is not the only relevant consideration.
-                </p>
+                <p>What exam are we taking? Our objective is to make something useful, not to maximize the number of keystrokes involved.</p>
             </article>
 
             <article class="faq-item">
                 <h2>Why should I use your software when I could just generate it myself?</h2>
-                <p>
-                    You absolutely can.
-                </p>
-                <p>
-                    You can also establish the requirements, design it,
-                    debug it, test it, document it, package it, distribute
-                    it, maintain it, and investigate whatever inevitably
-                    breaks six months later.
-                </p>
-                <p>
-                    Alternatively, we've already done that part.
-                </p>
+                <p>You absolutely can. You can also maintain it, debug it, document it, test it, package it, distribute it, and answer support emails about it. Alternatively, we’ve already done that part.</p>
             </article>
 
             <article class="faq-item">
-                <h2>Does Daybook or BingBeGone use AI while I'm using it?</h2>
-                <p>
-                    No. Neither product uses AI at runtime.
-                    The same applies to all of our currently released
-                    projects.
-                </p>
-                <p>
-                    We currently have no plans to incorporate AI into
-                    the runtime functionality of our products. If that
-                    changes, we will clearly disclose it in the relevant
-                    product documentation and update this policy as
-                    appropriate.
-                </p>
-                <p>
-                    A tool used to build a product does not necessarily
-                    become part of the product. Using Visual Studio
-                    to write software does not mean that the resulting
-                    software runs Visual Studio.
-                </p>
-                <p>
-                    AI-assisted development and AI-powered software
-                    are two different things.
-                </p>
+                <h2>Do Daybook or BingBeGone use AI while I’m using them?</h2>
+                <p>No. At the time of writing, none of our current projects use AI at runtime, and we have no plans to introduce it. If that changes, we will clearly disclose it in the relevant product documentation.</p>
+                <p>A tool used to build a product does not necessarily become part of the product. Similar to how using Visual Studio to write the code doesn’t mean that the product uses Visual Studio at runtime.</p>
             </article>
 
             <article class="faq-item">
-                <h2>Does your software send my information to AI services?</h2>
-                <p>
-                    No. None of our current products integrate with
-                    AI services or send user information to them as
-                    part of their operation.
-                </p>
-                <p>
-                    Our use of AI during development is separate from
-                    your use of our products. Installing one of our
-                    browser extensions or opening one of our web
-                    applications does not, by itself, establish a
-                    connection to ChatGPT, Claude, or another AI service.
-                </p>
-                <p>
-                    Any other data handling or network communication
-                    associated with a particular product is addressed
-                    in its applicable documentation and our
-                    <a href="privacy.html">Privacy Policy</a>.
-                </p>
+                <h2>What kind of access does your software have to my device?</h2>
+                <p>All of our current and planned software projects fall into one of two categories: browser extensions with scoped permissions or static web applications that execute locally in your browser.</p>
+                <p>Our browser extensions are designed to request only the permissions necessary for their intended functionality. Our static web applications are designed to perform their application logic locally on your device.</p>
+                <p>Neither architecture is inherently immune to security vulnerabilities, which is why we review and test our software regardless of its size or complexity. Refer to each project’s documentation and privacy policy for its specific permissions, storage, and network behavior.</p>
             </article>
 
             <article class="faq-item">
-                <h2>I don't believe you.</h2>
-                <p>
-                    All of our current projects are free and open-source
-                    software. The source code is available through our
-                    <a href="https://github.com/barelycompliant">GitHub</a>.
-                </p>
-                <p>
-                    You are welcome to inspect the implementation,
-                    examine its permissions, review its network
-                    behavior, and draw your own conclusions.
-                </p>
-                <p>
-                    Knock yourself out.
-                </p>
+                <h2>I don’t believe you.</h2>
+                <p>Everything is FOSS and on <a href="https://github.com/barelycompliant">our GitHub</a>. Knock yourself out.</p>
             </article>
 
             <article class="faq-item">
                 <h2>But what about the water and electricity?</h2>
-                <p>
-                    AI has real environmental costs, and those costs
-                    deserve scrutiny. Energy consumption, water usage,
-                    hardware requirements, and associated emissions
-                    vary with the model, workload, infrastructure,
-                    and location.
-                </p>
-                <p>
-                    We do not claim that our use of AI has no
-                    environmental impact. We also do not have sufficient
-                    provider-level information to calculate a reliable
-                    environmental footprint for our individual
-                    development activities.
-                </p>
-                <p>
-                    Treating every use of AI as environmentally
-                    equivalent is not particularly helpful.
-                    A brownie recipe and training a large model
-                    are not the same operation.
-                </p>
-                <p>
-                    Environmental concerns are legitimate. They are
-                    considerably more useful when discussed with
-                    context and accurate information.
-                </p>
+                <p>AI has real environmental costs, and those deserve scrutiny. They vary with the model, workload, and infrastructure. Treating every use of AI as equivalent is not particularly helpful. A brownie recipe and training a large model are not the same operation.</p>
             </article>
 
             <article class="faq-item">
-                <h2>What about privacy during development?</h2>
-                <p>
-                    Information submitted to an AI service may be
-                    processed, retained, or otherwise handled according
-                    to that provider's terms, settings, and privacy
-                    practices. We do not assume that an AI conversation
-                    is inherently confidential.
-                </p>
-                <p>
-                    Our development practice is to avoid submitting
-                    identifiable user information, private credentials,
-                    authentication tokens, confidential correspondence,
-                    or other sensitive information to AI services.
-                </p>
-                <p>
-                    Where a reported issue requires AI-assisted
-                    investigation, we aim to reproduce it using
-                    synthetic, redacted, or otherwise non-identifying
-                    information rather than submitting the original
-                    private material.
-                </p>
-                <p>
-                    Our use of AI to develop software does not give us
-                    permission to disregard the privacy of the people
-                    using it.
-                </p>
-                <p>
-                    For information about how Barely Compliant handles
-                    user information more generally, see our
-                    <a href="privacy.html">Privacy Policy</a>.
-                </p>
+                <h2>What about privacy?</h2>
+                <p>That is a legitimate concern. Information submitted to an AI service may be processed or retained by its provider, depending on the service and its applicable settings and policies. AI is not automatically private simply because it is being used as a development tool.</p>
+                <p>We use AI to develop our products, not to process your personal information. We do not intentionally submit users’ personal data, private credentials, or confidential support correspondence to AI services.</p>
+                <p>Our current products do not use AI at runtime and do not transmit user data to AI services as part of their functionality.</p>
+                <p>For information about how a particular product handles data, consult its documentation and applicable <a href="privacy.html">privacy policy</a>.</p>
             </article>
 
             <article class="faq-item">
                 <h2>What about copyright and licensing?</h2>
-                <p>
-                    These are legitimate concerns. AI-generated output
-                    is not automatically original, copyright-free,
-                    correctly attributed, or compatible with the license
-                    under which a project is distributed.
-                </p>
-                <p>
-                    We do not treat AI-generated code as exempt from
-                    applicable copyright or licensing requirements.
-                    We are responsible for the material we choose to
-                    incorporate into our projects and distribute.
-                </p>
-                <p>
-                    Where we knowingly incorporate third-party code,
-                    libraries, assets, or other materials, we aim to
-                    comply with their applicable licensing and
-                    attribution requirements.
-                </p>
-                <p>
-                    Our review process cannot guarantee that every
-                    generated fragment is entirely original or that
-                    no previously published implementation resembles it.
-                    AI systems do not necessarily provide reliable
-                    provenance information for their output.
-                </p>
-                <p>
-                    If you believe that material in one of our projects
-                    infringes your rights, violates an applicable
-                    license, or requires attribution that has not been
-                    provided, please contact
-                    <a href="mailto:support@barelycompliant.dev">support@barelycompliant.dev</a>
-                    with the relevant project, material, and supporting
-                    information so that we can investigate and address it.
-                </p>
-                <p>
-                    "The AI wrote it" is not a licensing strategy.
-                </p>
+                <p>Also a legitimate concern. AI-generated code does not automatically become exempt from copyright or licensing requirements, nor does an AI tool’s willingness to generate something establish that we have the right to distribute it.</p>
+                <p>We take responsibility for what we publish, including reviewing identifiable third-party code and dependencies for applicable licensing requirements. Where attribution, license notices, or other obligations apply, we aim to comply with them.</p>
+                <p>At the time of writing, all our projects are free and open-source software, and we have no plans to develop closed-source proprietary software. Each project’s repository contains its applicable license. Being open source does not, by itself, resolve every potential copyright or licensing issue.</p>
+                <p>If you believe something we have published infringes your rights or fails to comply with an applicable license, email <a href="mailto:support@barelycompliant.dev">support@barelycompliant.dev</a> with the relevant details so we can investigate and address it.</p>
             </article>
 
             <article class="faq-item">
-                <h2>Does being open source resolve those concerns?</h2>
-                <p>
-                    No. Making source code publicly available does not
-                    automatically resolve copyright, licensing, privacy,
-                    or security concerns.
-                </p>
-                <p>
-                    It does, however, allow people to inspect our work,
-                    identify potential problems, and hold us accountable
-                    for what we publish.
-                </p>
-                <p>
-                    Transparency is useful. It is not a substitute
-                    for responsibility.
-                </p>
-            </article>
-
-            <article class="faq-item">
-                <h2>Will your projects always be open source?</h2>
-                <p>
-                    All of our currently released projects are free
-                    and open source, and we currently have no plans
-                    to develop closed-source proprietary software.
-                </p>
-                <p>
-                    The specific rights, permissions, restrictions,
-                    and obligations associated with each project are
-                    governed by its applicable license and any
-                    relevant third-party licensing terms.
-                </p>
-                <p>
-                    This page describes our development practices
-                    and current intentions. It does not replace,
-                    modify, or supersede individual project licenses.
-                </p>
+                <h2>How should AI-generated software be judged?</h2>
+                <p>We believe software should be evaluated by what it does, how it behaves, how it is maintained, and how responsibly it is developed—not exclusively by how its source code was produced.</p>
+                <p>Manually written code is not inherently good code, and AI-generated code is not inherently bad code. Both are perfectly capable of being terrible. Both require review, testing, and someone willing to take responsibility for the result.</p>
             </article>
 
             <article class="faq-item">
                 <h2>Is AI going to replace all developers?</h2>
-                <p>
-                    Maybe? We aren't fortune tellers.
-                </p>
-                <p>
-                    We make software. Predicting the long-term
-                    trajectory of the global labor market is somewhat
-                    outside our advertised scope of services.
-                </p>
+                <p>Maybe? We aren’t fortune tellers.</p>
             </article>
 
             <article class="faq-item">
-                <h2>Do you think everyone should use AI?</h2>
-                <p>
-                    No. Use whatever tools work for you.
-                </p>
-                <p>
-                    We are not particularly interested in convincing
-                    every developer to adopt our workflow. We would
-                    appreciate the same courtesy in return.
-                </p>
-            </article>
-
-            <article class="faq-item">
-                <h2>I really can't stand that you use AI.</h2>
-                <p>
-                    Then don't use our stuff.
-                    This just ain't that complicated.
-                </p>
+                <h2>I really can’t stand that you use AI.</h2>
+                <p>Then don’t use our stuff. This just ain’t that complicated.</p>
             </article>
 
             <article class="faq-item">
                 <h2>Can I disagree with you and still use your software?</h2>
-                <p>
-                    Of course. There is no ideological entrance exam.
-                </p>
-                <p>
-                    You are welcome to disagree with our development
-                    practices, criticize our decisions, report issues,
-                    contribute to our projects, or simply use the
-                    software because it does something useful.
-                </p>
-                <p>
-                    Using one of our products does not require
-                    endorsing our opinions about artificial intelligence.
-                </p>
+                <p>Of course. There is no ideological entrance exam.</p>
             </article>
 
             <article class="faq-item">
                 <h2>I think AI is the worst thing in the world and you should shut down.</h2>
-                <p>
-                    Your feedback has been received.
-                    Development will continue.
-                </p>
+                <p>Your feedback has been received. Development will continue.</p>
             </article>
 
             <article class="faq-item">
                 <h2>Did you use AI to write this AI policy?</h2>
-                <p>
-                    Yes. We appreciate the irony.
-                </p>
+                <p>Yes. We appreciate the irony.</p>
             </article>
 
             <article class="faq-item">
@@ -584,9 +205,9 @@
                 <p>A Barely ⊅ Compliant project.</p>
             </div>
             <div>
-                <a href="https://github.com/barelycompliant">GitHub ↗</a>
-                · <a href="ai.html">AI Policy</a>
-                · <a href="privacy.html">Privacy</a>
+                <a href="https://github.com/barelycompliant">GitHub ↗</a> ·
+                <a href="ai.html">AI Policy</a> ·
+                <a href="privacy.html">Privacy</a>
                 <p>© <span id="year">2026</span> Barely ⊅ Compliant</p>
             </div>
         </div>
